@@ -1,0 +1,1 @@
+# Style rules, naming conventions, and anti-patterns
