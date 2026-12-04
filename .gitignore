@@ -30,6 +30,7 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
+*.tfplan.*
 
 # Credentials and local configuration
 *.pem
@@ -49,3 +50,4 @@ Thumbs.db
 
 # Logs
 *.log
+terraform/bootstrap/backend.hcl
